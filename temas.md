@@ -31,8 +31,9 @@ Ada Lovelace fue una matemática británica la cual fue considerada la primera p
 
  ### 27/11 · Voyager 1
 
-TU TEXTO DE 50 A 100 PALABRAS. En mitad del texto va el enlace, así:
-[Voyager 1 en Wikipedia](https://es.wikipedia.org/wiki/Voyager_1)
+La Voyager 1 es una nave de la NASA que viajó al espacio en 1977. Su misión era estudiar planetas lejanos como Júpiter y Saturno, pero siguió volando mucho más allá. En 2012, salió de nuestro sistema solar y entró en el espacio interestelar.
+Hoy es noticia porque está tan lejos, a unos 26.000 millones de kilómetros, que sus mensajes tardan un día entero en llegar a la Tierra.
+Como curiosidad, en 1990 tomó una foto famosa llamada el «Punto Azul Pálido». En ella, nuestro planeta se ve apenas como una mota de luz perdida en el universo.[Voyager 1 en Wikipedia](https://es.wikipedia.org/wiki/Voyager_1)
 
 | Dato | Voyager 1 |
 |---|---|
@@ -42,14 +43,14 @@ TU TEXTO DE 50 A 100 PALABRAS. En mitad del texto va el enlace, así:
 | Lo que tarda su señal en llegar | 24 HORAS Y 1 MINUTO |
 | Años de viaje | 49 AÑOS Y CASI 3 MESES |
 
-![DESCRIPCIÓN CORTA](capturas/voyager.jpg){: width="300"}
-*PIE DE FOTO. Imagen: EL AUTOR, [Wikimedia Commons](DIRECCIÓN DE LA PÁGINA DE LA IMAGEN)*
+![](capturas/voya){: width="300"}+
+Imagen: NASA/JPL, [Wikimedia Commons](https://commons.wikimedia.org/w/index.php?search=voyager+1&title=Special%3AMediaSearch&type=image)
 
 **Mi Disco de Oro 2026**
 
-- **Lo que pondría:** IMAGEN, CANCIÓN Y/O FRASE.
-- **En qué idioma:** IDIOMA.
-- **En qué formato:** FORMATO.
+- **Lo que pondría:** imágenes de ciudades
+- **En qué idioma:** inglés
+- **En qué formato:** sonda robótica ultraligera lanzada en un cohete pesado con asistencia gravitatoria
 
 ---
 
