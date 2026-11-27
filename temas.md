@@ -29,6 +29,30 @@ Ada Lovelace fue una matemática británica la cual fue considerada la primera p
 
  *Imagen: Alfred Edward Chalon, [enlace a wikipedia commons]([DIRECCIÓN DE LA PÁGINA DE LA IMAGEN](https://commons.wikimedia.org/w/index.php?search=ada+lovelace&title=Special%3AMediaSearch&type=image)*
 
+ ### 27/11 · Voyager 1
+
+TU TEXTO DE 50 A 100 PALABRAS. En mitad del texto va el enlace, así:
+[Voyager 1 en Wikipedia](https://es.wikipedia.org/wiki/Voyager_1)
+
+| Dato | Voyager 1 |
+|---|---|
+| Lanzamiento | 05 / 11 / 1977 |
+| Distancia a la Tierra |  26000 millones de kilómetros  |
+| Velocidad | 17 KM/S |
+| Lo que tarda su señal en llegar | 24 HORAS Y 1 MINUTO |
+| Años de viaje | 49 AÑOS Y CASI 3 MESES |
+
+![DESCRIPCIÓN CORTA](capturas/voyager.jpg){: width="300"}
+*PIE DE FOTO. Imagen: EL AUTOR, [Wikimedia Commons](DIRECCIÓN DE LA PÁGINA DE LA IMAGEN)*
+
+**Mi Disco de Oro 2026**
+
+- **Lo que pondría:** IMAGEN, CANCIÓN Y/O FRASE.
+- **En qué idioma:** IDIOMA.
+- **En qué formato:** FORMATO.
+
+---
+
 
 
 
